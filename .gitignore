@@ -1,0 +1,10 @@
+.env
+data/
+logs/
+.agent/
+.omx/
+docs/superpowers/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
