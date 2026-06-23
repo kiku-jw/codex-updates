@@ -254,3 +254,7 @@ Composer receives a strict JSON-only prompt. The generated text must:
 - not include links because the publisher adds the release link.
 
 The renderer escapes all model text before sending Telegram HTML.
+
+## License
+
+AGPL-3.0. See [LICENSE](LICENSE).
