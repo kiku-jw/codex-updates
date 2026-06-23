@@ -7,6 +7,16 @@ It reads `openai/codex` GitHub releases, asks OmniRoute `grok-composer/composer-
 Posts are sent to `TELEGRAM_CHAT_ID` and also mirrored to every chat in `TELEGRAM_MIRROR_CHAT_IDS`.
 For private Telegram channels, use the Bot API chat id form, usually `-100...`.
 
+Primary CTA: preview or draft locally before enabling any public Telegram send.
+
+```bash
+python3 -m codex_updates preview --env-file .env --dry-run
+python3 -m codex_updates draft-latest --env-file .env --send
+```
+
+Expected result: deterministic preview text or a private stored draft. Public
+posting requires an explicit `--send` path and configured chat IDs.
+
 ## Setup
 
 1. Add `@crabkiku_bot` as an administrator of `@codex_updates`.
